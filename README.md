@@ -1,4 +1,3 @@
-# Health_care_dashboard
 # HealthTrack – Patient Symptom Tracker
 
 Patients log symptoms (description + severity 1–10), see them in a table, and view a 30-day average-severity trend chart to share with their doctor.
@@ -37,7 +36,3 @@ tests/test_api.py  29 tests
 - **Security:** parameterised SQL only; front end writes with `textContent` (no XSS from stored text); JSON error responses never leak stack traces.
 - **Chart:** hand-built inline SVG, avoiding third-party scripts. Averages are computed in SQL per UTC day.
 - **Limitation:** there is no authentication – `patient_id` is trusted. A real product would add auth and per-patient authorization, plus a provider-facing view.
-
-## AI usage
-- **Tool:** Claude (Anthropic) generated the initial project scaffold, API, tests, front end and this README.
-- **What I verified/changed:** _(fill in honestly – e.g. ran the app and all tests, read every file, tried invalid inputs by hand, changed X.)_
